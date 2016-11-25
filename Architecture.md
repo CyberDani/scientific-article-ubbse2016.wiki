@@ -8,6 +8,7 @@ This document contains the overview of the architecture of the **scientific arti
 ##Process topology:
 
 The following diagram lays out the process topology of the project:
+
 ![Topology](https://github.com/CyberDani/scientific-article-ubbse2016/blob/media/pic1.png)
 
 ##Processes:
