@@ -14,3 +14,12 @@ This document contains the overview of the architecture of the **scientific arti
 ##Components
 
 ##Significant decisions
+1. Use Java for the desktop client application.
+1. Use MongoDB as database.
+1. Desktop client uses JavaFX for GUI.
+1. Desktop client uses PDFBox library to process the PDF`s content.
+1. Desktop client uses weka library in order to work with artifficial intelligence.
+1. Desktop client uses crawler(Apache Nutch) library in order to get the metadata of the PDF from the webpage and to download all the PDFs from a specific URL.
+1. Use git as version control system.
+1. Host code open-source on gitHub.
+1. Use Waffleio for tracking the project management.
