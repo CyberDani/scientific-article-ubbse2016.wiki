@@ -19,8 +19,8 @@ The project consists of the following processes:
 
 ##Communication between processes:
 The processes communicate with eachother by the following:
-* the database is running on a console;
-* the desktop PC client communicate with the database managed by the mongodb library
+* the database is sending and recieving data from the client;
+* the desktop PC client communicate with the database managed by the jdbc driver;
 
 ##Components
 
