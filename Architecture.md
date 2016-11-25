@@ -18,6 +18,9 @@ The project consists of the following processes:
 1. **Desktop Client** - compact client running on Java desktop application on a PC, sending and receiving data from the server.
 
 ##Communication between processes:
+The processes communicate with eachother by the following:
+* the database is running on a console;
+* the desktop PC client communicate with the database managed by the mongodb library
 
 ##Components
 
