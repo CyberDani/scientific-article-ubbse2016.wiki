@@ -8,6 +8,10 @@ This document contains the overview of the architecture of the **scientific arti
 ##Process topology:
 
 ##Processes:
+The project consists of the following processes:
+
+1. **Database** - a MongoDB database will run on a server.
+1. **Desktop Client** - compact client running on Java desktop application, sending and receiving data from the server.
 
 ##Communication between processes:
 
