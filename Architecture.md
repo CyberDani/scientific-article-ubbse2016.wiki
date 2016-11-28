@@ -27,7 +27,7 @@ The following diagram presents the main components per process:
 
 The components' descriptions:
 * PDFProcessor
-   Rrovides information about the text - average font size, title font size, titles , average row number/paragraph.
+   + Rrovides information about the text - average font size, title font size, titles , average row number/paragraph.
 * GUI
    You can load a PDF;
    After processing the GUI shows if a PDF is scientific or not;
