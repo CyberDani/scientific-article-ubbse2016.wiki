@@ -26,29 +26,29 @@ The processes communicate with eachother by the following:
 The following diagram presents the main components per process:
 
 The components' descriptions:
-* PDFProcessor
+* **PDFProcessor**
    Provides information about the text:
    + Average font size;
    + Title font size;
    + Titles;
    + Average row number/paragraph.
-* GUI
+* **GUI**
    + You can load a PDF;
    + After processing the GUI shows if a PDF is scientific or not;
    + You can run a Crawler to gather PDF's;
    + You can save these data;
    + You can load statistics about processed PDF's.
-* MongoDBjdbc
+* **MongoDBjdbc**
    + Create connection between mongoDB database and the desktop client application;
    + This component contains functions which can manipulate datas.
-* Weka
+* **Weka**
    + This component collects the PDF information from the database;
    + Builds the training set from it;
    + Uses machine learning algorithms in order to predict an unseen PDF.
-* Crawler
+* **Crawler**
    + It can dowload PDF's from a given URL;
    + It can extract metadata from a page.
-* PDFData
+* **PDFData**
    + Is the representation of the PDF (model component).
 
 ##Significant decisions
