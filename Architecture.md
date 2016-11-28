@@ -25,6 +25,8 @@ The processes communicate with eachother by the following:
 ##Components
 The following diagram presents the main components per process:
 
+![UML representation](https://github.com/CyberDani/scientific-article-ubbse2016/blob/media/pic1_3.png)
+
 The components' descriptions:
 * **PDFProcessor** - Provides information about the text:
    + Average font size;
