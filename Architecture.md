@@ -27,7 +27,7 @@ The following diagram presents the main components per process:
 
 The components' descriptions:
 * **PDFProcessor**
-   Provides information about the text:
+   - Provides information about the text:
    + Average font size;
    + Title font size;
    + Titles;
