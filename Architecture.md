@@ -23,6 +23,29 @@ The processes communicate with eachother by the following:
 * the desktop PC client communicate with the database managed by the jdbc driver;
 
 ##Components
+The following diagram presents the main components per process:
+
+The components' descriptions:
+* PDFProcessor
+   Rrovides information about the text - average font size, title font size, titles , average row number/paragraph.
+* GUI
+   You can load a PDF;
+   After processing the GUI shows if a PDF is scientific or not;
+   You can run a Crawler to gather PDF's;
+   You can save these data;
+   You can load statistics about processed PDF's.
+* MongoDBjdbc
+   Create connection between mongoDB database and the desktop client application;
+   This component contains functions which can manipulate datas.
+* Weka
+   This component collects the PDF information from the database;
+   Builds the training set from it;
+   Uses machine learning algorithms in order to predict an unseen PDF.
+* Crawler
+   It can dowload PDF's from a given URL;
+   It can extract metadata from a page.
+* PDFData
+   Is the representation of the PDF (model component).
 
 ##Significant decisions
 1. Use Java for the desktop client application.
