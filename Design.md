@@ -1,1 +1,1 @@
-##Architecture of our project:
+##Design of our project:
