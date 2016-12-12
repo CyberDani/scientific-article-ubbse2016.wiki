@@ -6,10 +6,11 @@ Welcome to the design page of the **scientific article** project.
 
 The document is about the design of the **Scientific Article** project. This document is made to help the development, find coding problems, but is also an assignment of the Software Engineering university subject.
 
-##Design patterns:
+##Used design patterns:
 
-Name at least 3 design patterns your project will use, and describe the
-scenario they will be used for.
+**Abstract DAO factory pattern** - The data access and manipulation is realized by a JDBCDAOFactory class. It has a single method which returns a JDBCPDFDAO.
+**Singleton pattern** - The ConnectionManager class is a singleton class, because it has only one instance from which we get the instance.
+**Proxy pattern** - Meanwhile the data is processed, the screen is locked and a waiting message is shown on it.
 
 ##Load PDF scenario
 
