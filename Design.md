@@ -11,7 +11,7 @@ The document is about the design of the **Scientific Article** project. This doc
 Name at least 3 design patterns your project will use, and describe the
 scenario they will be used for.
 
-##Sequence
+##Load PDF scenario
 
 Load PDF and process it. By pressing the load PDF button it will process the PDF: 
  * First the PDF get's processed by a processor class.
