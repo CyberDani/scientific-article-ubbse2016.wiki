@@ -8,7 +8,7 @@ The document is about the design of the **Scientific Article** project. This doc
 
 ##Used design patterns:
 
-**Abstract DAO factory pattern** - The data access and manipulation is realized by a JDBCDAOFactory class. It has a single method which returns a JDBCPDFDAO.
+**Abstract DAO factory pattern** - The data access and manipulation is realized by a JdbcDAOFactory class. It has a single method which returns a JdbcPdfDAO.
 
 **Singleton pattern** - The ConnectionManager class is a singleton class, because it has only one instance from which we get the instance.
 
