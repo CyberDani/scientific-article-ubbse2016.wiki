@@ -12,7 +12,7 @@ The document is about the design of the **Scientific Article** project. This doc
 
 **Singleton pattern** - The ConnectionManager class is a singleton class, because it has only one instance from which we get the instance.
 
-**Proxy pattern** - Meanwhile the data is processed, the screen is locked and a waiting message is shown on it.
+**Proxy pattern** - Meanwhile the data is processed(training set is building up or it is learning), the screen on the FXML GUI is locked and a waiting message is shown on it.
 
 ##Load PDF scenario
 
