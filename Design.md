@@ -18,7 +18,7 @@ The document is about the design of the **Scientific Article** project. This doc
 
  * Selected components: **MongoDBJdbc**, **GUI**, **PDFData**
  * Relevant classes: 1. **MongoDBJdbc** - PDFDAO - It is responsible for the database procedures.
-                  - DAOFactory
+                  1. DAOFactory
 
 ##Load PDF scenario
 
