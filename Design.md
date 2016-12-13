@@ -31,6 +31,8 @@ The document is about the design of the **Scientific Article** project. This doc
     * **GUI**
         1. LearningFXController - It is the main UI when the application starts. Here the user needs to building up the training set form the database or locally from a file. 
         1. MyFXController - Here the user already has the specified training set. Now he/she can select a learning algorithm and train his dataset, then predict an unseen PDF.
+ * Class diagramm
+![class diagramm](https://github.com/CyberDani/scientific-article-ubbse2016/blob/media/pic4.png)
 
 ##Load PDF scenario
 
