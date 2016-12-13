@@ -19,16 +19,18 @@ The document is about the design of the **Scientific Article** project. This doc
  * Selected components: **MongoDBJdbc**, **GUI**, **PDFData**
  * Relevant classes: 
 **MongoDBJdbc** 
-* PDFDAO - It is an interface that defines the database`s procedures functions.
+1. PDFDAO - It is an interface that defines the database`s procedures functions.
 1. DAOFactory - It is an abstract class that returns a JDBCDaoFactory instance.
 1. JDBCDAOFactory - It is an abstract class that returns a JdbcPDFDAO instance.
 1. JdbcPDFDAO - Implements PDFDAO and it is responsible for the database procedures.
 1. ConnectionManager - It initializes a connection with the mongoDB database.
 
 **PDFData**
+
 1. PDF - It is a model class that contains the attributes of a PDF.
 
 **GUI**
+
 1. LearningFXController - It is the main UI when the application starts. Here the user needs to building up the training set form the database or locally from a file. 
 1. MyFXController - Here the user already has the specified training set. Now he/she can select a learning algorithm and train his dataset, then predict an unseen PDF.
 
