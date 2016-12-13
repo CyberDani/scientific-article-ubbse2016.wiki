@@ -19,7 +19,7 @@ The document is about the design of the **Scientific Article** project. This doc
  * Selected components: **MongoDBJdbc**, **GUI**, **PDFData**
  * Relevant classes: 
 **MongoDBJdbc** 
-1. PDFDAO - It is an interface that defines the database`s procedures functions.
+* PDFDAO - It is an interface that defines the database`s procedures functions.
 1. DAOFactory - It is an abstract class that returns a JDBCDaoFactory instance.
 1. JDBCDAOFactory - It is an abstract class that returns a JdbcPDFDAO instance.
 1. JdbcPDFDAO - Implements PDFDAO and it is responsible for the database procedures.
