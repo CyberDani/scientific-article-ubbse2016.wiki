@@ -14,6 +14,12 @@ The document is about the design of the **Scientific Article** project. This doc
 
 **Proxy pattern** - Meanwhile the data is processed(training set is building up or it is learning), the screen on the FXML GUI is locked and a waiting message is shown on it.
 
+##Class-level structure
+
+ * Selected components: **MongoDBJdbc**, **GUI**, **PDFData**
+ * Relevant classes: * **MongoDBJdbc** - PDFDAO - It is responsible for the database procedures.
+                  - DAOFactory
+
 ##Load PDF scenario
 
 Load PDF and process it. By pressing the load PDF button it will process the PDF: 
