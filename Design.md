@@ -19,5 +19,6 @@ The document is about the design of the **Scientific Article** project. This doc
 Load PDF and process it. By pressing the load PDF button it will process the PDF: 
  * First the PDF get's processed by a processor class.
  * The processed data is shown on GUI.
+ * Referred user story numbers: 2, 3, 4, 6, 9, 10, 14, 21, 28;
 
 ![sequence diagram](https://github.com/CyberDani/scientific-article-ubbse2016/blob/media/sequenceDiag.png)
